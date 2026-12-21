@@ -136,8 +136,11 @@ print(f"   Ohio usable weeks: {len(ohio_shifted)}")
 # ============================================================
 # STEP 6: SAVE CLEAN DATASETS FOR MODELING
 # ============================================================
-us_shifted.to_csv("us_clean_shifted.csv")
-ohio_shifted.to_csv("ohio_clean_shifted.csv")
+us_output = os.path.join(folder, "us_clean_shifted.csv")
+ohio_output = os.path.join(folder, "ohio_clean_shifted.csv")
+
+us_shifted.to_csv(us_output)
+ohio_shifted.to_csv(ohio_output)
 
 print("\n✅ Preprocessing complete!")
 print("Saved: us_clean_shifted.csv and ohio_clean_shifted.csv")
