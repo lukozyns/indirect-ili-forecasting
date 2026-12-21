@@ -1,0 +1,21 @@
+# Local source and generated datasets
+sample_data/*.csv
+*.csv
+
+# Generated figures
+graph_*.png
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
