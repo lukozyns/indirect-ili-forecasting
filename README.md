@@ -16,16 +16,25 @@ To design a low-cost, reproducible forecasting pipeline that predicts next-week 
 - **Data Sources**: CDC ILINet (weekly surveillance), Google Trends (historical search volume)
 
 ## 📂 Repository Structure
-- `src/`: Python scripts for data preprocessing and model training.
-- `data/`: Raw and processed CSV files (not included in this public repo).
-- `README.md`: This project documentation.
+- `01_preprocessing.py`: Python script for data cleaning, alignment, and 1-week leakage prevention.
+- `02_modeling.py`: Python script for Random Forest training, evaluation, and diagnostic visualization.
+- `sample_data/`: Directory for raw CSV files (not included in this public repo).
+
+## ⚠️ DATA REQUIREMENTS DISCLAIMER
+This repository contains the *code* for the forecasting pipeline, but **not the raw data files** (to keep the repository lightweight and comply with data hosting best practices). 
+
+To run this project locally, you must place your own CSV files in a folder named `sample_data/` with the following exact filenames:
+1. `ILI_National.csv` (US CDC ILINet weekly data)
+2. `cdc_ili_ohio.csv` (Ohio CDC ILINet weekly data, using % Unweighted ILI)
+3. `GT_National.csv` (US Google Trends search volume for the 5 indirect terms)
+4. `GT_Ohio.csv` (Ohio Google Trends search volume for the 5 indirect terms)
 
 ## 🚀 How to Run
 1. Clone the repository.
 2. Install dependencies: `pip install pandas scikit-learn matplotlib seaborn`
-3. Place your CSV files in the `data/` directory.
-4. Run the preprocessing script: `python src/preprocessing.py`
-5. Run the modeling script: `python src/modeling.py`
+3. Create a `sample_data/` folder and add the 4 required CSV files listed above.
+4. Run the preprocessing script: `python 01_preprocessing.py`
+5. Run the modeling script: `python 02_modeling.py`
 
 ---
 *Built by Luke Xie | 8th Grade Engineering Research*
