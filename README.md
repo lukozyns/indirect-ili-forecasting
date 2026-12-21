@@ -149,6 +149,7 @@ This is a research prototype, not a clinically validated forecasting service. It
 ## Project documents
 
 - [Methodology and data handling](docs/methodology.md)
+- [Data dictionary](docs/data-dictionary.md)
 - [Engineering record and unresolved issues](docs/engineering-record.md)
 - [Reported results and interpretation](docs/results.md)
 
