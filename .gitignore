@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local source data and generated outputs
+sample_data/
+data/raw/
+data/processed/
+runs/
+outputs/
+*.zip
+*.log
+
+# Notebook and editor artifacts
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
