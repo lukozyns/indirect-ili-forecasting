@@ -1,0 +1,8 @@
+# Initial dependency set for the project.
+# Pin exact versions after the reviewed V2.2 source is committed and tested.
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+pytrends
